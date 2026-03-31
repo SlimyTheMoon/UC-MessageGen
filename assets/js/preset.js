@@ -221,7 +221,7 @@ function buildBBCode() {
 		parts.push('[b]Character Position:[/b] ' + form.charposition.value.trim());
 	}
 	if (form.ishiring && form.ishiring.checked) {
-		parts.push('[b][color=#4335b0]Union Corse is recruiting![/color][/b]');
+		parts.push('[b][color=#4335b0] The Unione Corse is recruiting![/color][/b]');
 	}
 	
 
@@ -248,7 +248,7 @@ function buildBBCode() {
 	}
 
 	if (form.ishiring && form.ishiring.checked) {
-		parts.push('[b][color=#4335b0]Union Corse is recruiting![/color][/b]');
+		parts.push('[b][color=#4335b0] The Unione Corse is recruiting![/color][/b]');
 	}
 
 	return parts.join('\n\n');
@@ -409,7 +409,7 @@ function renderRawTemplate() {
 
 
 var templateFiles = [
-	{ path: 'assets/templates/template.md', name: 'Union Corse' },
+	{ path: 'assets/templates/template.md', name: 'The Unione Corse' },
 ];
 
 function loadTemplateFile(filePath) {

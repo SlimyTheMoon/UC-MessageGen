@@ -1,6 +1,6 @@
-# Union Corse — WebRP Message Generator
+# The Unione Corse — WebRP Message Generator
 
-BBCode message generator for Union Corse roleplay. Fill in the form, pick a template, and get ready-to-paste forum BBCode.
+BBCode message generator for The Unione Corse roleplay. Fill in the form, pick a template, and get ready-to-paste forum BBCode.
 
 ---
 
@@ -13,8 +13,8 @@ go run server.go          # serves on http://127.0.0.1:8080
 Or use Docker:
 
 ```bash
-docker build -t unioncorse-webrp .
-docker run -p 8080:8080 unioncorse-webrp
+docker build -t theunionecorse-webrp .
+docker run -p 8080:8080 theunionecorse-webrp
 ```
 
 ---
@@ -50,7 +50,7 @@ Templates live in `assets/templates/`. Each `.md` file contains raw BBCode with 
 
 ```js
 var templateFiles = [
-    { path: 'assets/templates/template.md', name: 'Union Corse' },
+    { path: 'assets/templates/template.md', name: ' The Unione Corse' },
     { path: 'assets/templates/threat.md',   name: 'Threat Letter' },
 ];
 ```
@@ -86,10 +86,10 @@ Presets are defined in `assets/js/preset.js` inside the `getval()` function. Eac
 index.html                    Main app page
 server.go                     Go file server
 assets/
-  css/main.css                Styles (indigo/purple Union Corse theme)
+  css/main.css                Styles (indigo/purple The Unione Corse theme)
   js/main.js                  UI logic (toggles, modal, copy, events)
   js/preset.js                Presets, BBCode builder, template parser & renderer
-  templates/template.md       Default Union Corse BBCode template
+  templates/template.md       Default The Unione Corse BBCode template
 images/
   bg.jpg                      Background image
   overlay.png                 Overlay texture
